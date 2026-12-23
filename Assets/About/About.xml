@@ -11,7 +11,15 @@
 		<li>1.6</li>
 		<li>1.7</li>
 	</supportedVersions>
-	<description>Removes psycasts and meditation.</description>
+	<description><![CDATA[Removes psycasts and meditation.
+
+<b>What it does</b>
+• Pawns cannot gain psycast abilities; existing ones are removed when a save is loaded.
+• Psylinks cannot be added. A psylink a pawn would get (or already has) is turned into psychic amplifiers in the pawn's inventory, one per psylink level.
+• Meditation is disabled: pawns cannot meditate, the <i>Meditate</i> time assignment is hidden and existing assignments are replaced with <i>Anything</i>, and the meditation spot is removed.
+• Royalty's psycast, psyfocus, psylink and meditation features are reported as unavailable.
+
+Requires Harmony (https://steamcommunity.com/workshop/filedetails/?id=2009463077).]]></description>
 	<modDependencies>
 		<li>
 			<packageId>brrainz.harmony</packageId>

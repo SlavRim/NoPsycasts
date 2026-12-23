@@ -10,7 +10,6 @@ it to the Steam Workshop. Edit it here, not in `About.xml`.
 
 <!-- DESCRIPTION:START -->
 Removes psycasts and meditation.
-<!-- DESCRIPTION:END -->
 
 ## What it does
 
@@ -22,6 +21,7 @@ Removes psycasts and meditation.
 - Royalty's psycast, psyfocus, psylink and meditation features are reported as unavailable.
 
 Requires [Harmony](https://steamcommunity.com/workshop/filedetails/?id=2009463077).
+<!-- DESCRIPTION:END -->
 
 ## Supported versions
 
