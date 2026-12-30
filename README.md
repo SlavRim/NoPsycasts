@@ -52,3 +52,5 @@ dotnet tool run rim-mod-tool verify               # build every version (Release
 `versions.json` lists the supported game versions; after changing it, run
 `dotnet tool run rim-mod-tool sync`. See [AGENTS.md](AGENTS.md) and the
 [SDK documentation](https://github.com/SlavRim/ModSdk/tree/main/docs) for more.
+
+<!-- Preview.png (Red "No" 1.6x bigger, yellow bottom line, lines not touching): python3 ~/.claude/mod-preview/make-preview.py Assets/About/Preview.png "No" "Psycasts" --accent 190,168,76 --colors "138,83,83;" --sizes 1.6,1 -->

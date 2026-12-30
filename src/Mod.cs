@@ -5,7 +5,6 @@ namespace NoPsycasts;
 public sealed class Mod : Verse.Mod
 {
     public static Mod Instance { get; private set; }
-    public readonly Harmony Harmony = new(nameof(NoPsycasts));
     public Mod(ModContentPack content) : base(content)
     {
         Instance = this;
@@ -15,7 +14,7 @@ public sealed class Mod : Verse.Mod
         try
         {
             DebugMessage("Patching.");
-            Harmony.PatchAll();
+            HarmonyPatcher.Apply();
             DebugMessage("Removing related defs.");
             RemoveRelatedDefs();
             DebugMessage("Loaded successfully.");
@@ -23,7 +22,7 @@ public sealed class Mod : Verse.Mod
         catch (Exception ex)
         {
             DebugMessage("Failed to load.", Log.Error);
-            Harmony.UnpatchAll(Harmony.Id);
+            HarmonyPatcher.Harmony.UnpatchAll(HarmonyPatcher.Harmony.Id);
             DebugMessage(ex, Log.Error);
         }
     }
